@@ -1,0 +1,16 @@
+make.fun Bounty Verification Log — The One Percent Excuse
+Date: 2026-12-03
+Bounty: https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a
+
+Command: python3 main.py
+Run 1 stdout: I warned you at 20%, begged at 10%, and threatened at 5%, so don't cry over my corpse now; I'm not dying, I'm just finally leaving you on read.
+Run 1 chars:  143 (<= 280, single line)
+Run 1 bytes:  144
+Run 1 SHA-256: 163993087998583692abadaa238d991134aadf07c427986651d9775a5ce572bc
+
+Run 2 stdout: I warned you at 20%, begged at 10%, and threatened at 5%, so don't cry over my corpse now; I'm not dying, I'm just finally leaving you on read.
+Run 2 bytes:  144
+Run 2 SHA-256: 163993087998583692abadaa238d991134aadf07c427986651d9775a5ce572bc
+
+Byte-identical: YES
+Dependencies: Python standard library only (zero third-party packages, zero network calls)
